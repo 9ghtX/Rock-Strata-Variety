@@ -172,11 +172,11 @@ namespace rockstratavariety
                 IntDataMap2D wrockMap = ___mapChunk.MapRegion.RockStrata[strataId];
                 float wstep = (float)wrockMap.InnerSize / (float)___regionChunkSize;
                 var nx = (float)___rdx * wstep + wstep * ((float)lx + distx) / 32f;
-                var nz = (float)___rdx * wstep + wstep * ((float)lz + distx) / 32f;
+                var nz = (float)___rdz * wstep + wstep * ((float)lz + distz) / 32f;
 
                 // 1.20 value clamping for chunk borders (idk if this is necessary but adding it for consistency)
-                //nx = Math.Max(nx, -1.499f);
-                //nz = Math.Max(nz, -1.499f);
+                nx = Math.Max(nx, -1.499f);
+                nz = Math.Max(nz, -1.499f);
 
                 float noiseThickness = wrockMap.GetIntLerpedCorrectly(nx, nz);
                 strataWeightedThickness[strataId] = noiseThickness; // this strataId's genned thickness, per noise map
@@ -327,3 +327,4 @@ namespace rockstratavariety
 
     }
 }
+
