@@ -1,0 +1,14 @@
+{
+  "Type": "code",
+  "ModID": "rockstratavariety",
+  "Name": "Rock Strata Variety",
+  "Description": "Patches rock strata generation to allow more varied rock type distribution.",
+  "Version": "0.0.4",
+  "NetworkVersion": null,
+  "Website": "",
+  "Authors": [ "chisps" ],
+  "Contributors": [ "9ghtX" ],
+  "Side": "Server",
+  "RequiredOnServer": true,
+  "Dependencies": {}
+}
